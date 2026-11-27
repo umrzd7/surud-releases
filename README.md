@@ -1,2 +1,27 @@
-# surud-releases
-SURUD music player - APK downloads
+# 🎵 SURUD
+
+**Плеери мусиқӣ бе реклама · Музыкальный плеер без рекламы · Ad-free music player**
+
+## ⬇️ Скачать / Зеркашӣ
+
+### [📱 SURUD.apk — Android](https://github.com/umrzd7/surud-releases/releases/latest/download/SURUD.apk)
+### [💻 SURUD.exe — Windows](https://github.com/umrzd7/surud-releases/releases/latest/download/SURUD.exe)
+
+Ҳама версияҳо / Все версии: [Releases](https://github.com/umrzd7/surud-releases/releases)
+
+---
+
+**Тоҷикӣ.** APK-ро скачать кунед ва кушоед. Агар телефон пурсад, «Иҷозат аз ин манбаъ»-ро фаъол кунед. Барнома худаш дар бораи версияи нав хабар медиҳад.
+
+**Русский.** Скачайте APK и откройте. Если телефон спросит — разрешите установку из этого источника. Приложение само сообщает о новых версиях.
+
+**English.** Download the APK and open it. Allow installs from this source if asked. The app notifies you about updates.
+
+### Имкониятҳо / Возможности
+- Ҷустуҷӯи сурудҳо, тавсияҳо аз рӯи завқ · Поиск и рекомендации по вкусу
+- Скачать ва гӯш кардан бе интернет · Загрузка и прослушивание офлайн
+- Пахш дар фон, эквалайзер, таймери хоб · Фоновое воспроизведение, эквалайзер, таймер сна
+- Шазам: ёфтани суруд аз садо · Распознавание песен
+- Забонҳо: тоҷикӣ, русский, English
+
+*SURUD ҳисоб талаб намекунад ва маълумоти шахсӣ ҷамъ намекунад. · SURUD не требует аккаунта и не собирает личные данные.*
